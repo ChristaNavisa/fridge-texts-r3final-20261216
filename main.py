@@ -1,3 +1,5 @@
+"""Write the fridge's 3am text to the entry file."""
+
 import os
 
 LINE = (
